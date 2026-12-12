@@ -6,5 +6,7 @@ using Aqua
     @testset "Code quality (Aqua.jl)" begin
         Aqua.test_all(UnitfulNoether)
     end
-    # Write your tests here.
+    @testset "Test SI equivalence" begin
+        1u"Nr" == 1u"kg*m/s"
+    end
 end
