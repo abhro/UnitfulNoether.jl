@@ -4,3 +4,6 @@ UnitfulNoether = "d4bbef05-fb45-4e96-8b15-e06cf156996a"
 
 [sources]
 UnitfulNoether = {path = ".."}
+
+[compat]
+Documenter = "1"
