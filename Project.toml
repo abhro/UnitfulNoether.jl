@@ -1,0 +1,7 @@
+name = "UnitfulNoether"
+uuid = "d4bbef05-fb45-4e96-8b15-e06cf156996a"
+authors = ["Abhro R. and contributors"]
+version = "0.0.0-DEV"
+
+[compat]
+julia = "1.10"
